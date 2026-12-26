@@ -1,0 +1,1 @@
+{"name": "vitl_oam", "min_free_mib": 8500, "output": "val_010000.json", "args": ["--arch", "vitl16", "--unfreeze", "4", "--gsd", "0.04", "0.12", "--size", "768", "--batch", "4", "--color", "--eval-scale", "g0.06", "--workers", "6", "--iters", "10000", "--data", "oam", "--init", "{work}/pilot.pth"]}

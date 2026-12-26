@@ -1,0 +1,2 @@
+line-length = 140
+include = ["crown_training/**/*.py", "tests/test_training.py", "tests/training_smoke.py", "tests/fake_trainer.py"]
